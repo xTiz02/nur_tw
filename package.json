@@ -1,0 +1,34 @@
+{
+  "name": "nurtw",
+  "version": "0.1.0",
+  "description": "Backend propio en TypeScript para interactuar con Twitch usando Twurple",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "demo:webhook": "tsx examples/webhook_demo.ts",
+    "demo:chat": "tsx examples/simulate_chat.ts",
+    "demo:ws": "tsx examples/websocket_demo.ts"
+  },
+  "keywords": [
+    "twitch",
+    "twurple",
+    "eventsub"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@twurple/api": "^8.2.0",
+    "@twurple/auth": "^8.2.0",
+    "@twurple/eventsub-base": "^8.2.0",
+    "@twurple/eventsub-http": "^8.2.0",
+    "@twurple/eventsub-ws": "^8.2.0",
+    "dotenv": "^18.0.9",
+    "ws": "^8.22.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
